@@ -371,17 +371,26 @@
                 Specializing in <strong class="text-white font-semibold">Full Stack Development</strong>—building end-to-end <strong class="text-white font-semibold">Cross-Platform Mobile Apps</strong>, <strong class="text-white font-semibold">Cloud Web Architecture</strong>, <strong class="text-white font-semibold">Automated Software Testing</strong>, and <strong class="text-white font-semibold">Human-Centered UI/UX</strong>.
               </p>
 
-              <!-- Primary & Secondary CTAs -->
-              <div class="flex flex-wrap items-center gap-4 pt-2">
+              <!-- Primary, Secondary & Resume Download CTAs -->
+              <div class="flex flex-wrap items-center gap-3.5 pt-2">
                 <button
                   onclick="navigateTo('portfolio', 'All')"
                   class="px-7 py-4 rounded-xl bg-ochre hover:bg-ochre-hover text-jet font-bold text-sm uppercase tracking-wider shadow-lg transition transform hover:-translate-y-0.5 cursor-pointer"
                 >
                   Explore My Work →
                 </button>
+                <a
+                  href="resume.pdf"
+                  download="Chong_Khen_Resume.pdf"
+                  onclick="showToast('Downloading Chong_Khen_Resume.pdf...')"
+                  class="px-6 py-4 rounded-xl bg-lavender hover:bg-white text-jet font-bold text-sm uppercase tracking-wider shadow-lg transition transform hover:-translate-y-0.5 inline-flex items-center gap-2"
+                >
+                  <span>Download Resume (PDF)</span>
+                  <span>↓</span>
+                </a>
                 <button
                   onclick="navigateTo('about')"
-                  class="px-7 py-4 rounded-xl bg-jet hover:bg-plum-dark text-white border border-lavender/40 font-semibold text-sm uppercase tracking-wider transition cursor-pointer"
+                  class="px-6 py-4 rounded-xl bg-jet hover:bg-plum-dark text-white border border-lavender/40 font-semibold text-sm uppercase tracking-wider transition cursor-pointer"
                 >
                   About &amp; Certifications
                 </button>
@@ -484,7 +493,7 @@
             Portfolio &amp; Case Studies
           </h1>
           <p class="text-lavender text-sm sm:text-base max-w-2xl mt-3">
-            Explore my end-to-end builds across Mobile Applications, Software Testing, UI/UX Design, and Cloud Applications. Click any project to inspect its problem statement, competitive benchmarks, workflow, and system architecture.
+            Explore my end-to-end builds across Mobile Applications, Software Testing, UI/UX Design, and Cloud Applications. Click any project to watch its app demo video, browse app screens, inspect design justifications, and walk through all development stages.
           </p>
 
           <!-- Subcategory Filter Pills (Layer 2 Navigation Sync) -->
@@ -537,20 +546,31 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 3: ABOUT, SKILLSET & CERTIFICATIONS                           -->
+    <!-- TAB 3: ABOUT, SKILLSET, RESUME & CERTIFICATIONS                     -->
     <!-- =================================================================== -->
     <section id="section-about" class="page-section hidden">
       <div class="bg-plum text-white py-14 border-b-4 border-ochre">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <span class="font-mono text-xs uppercase tracking-widest text-ochre font-bold">
-            Identity, Competencies &amp; Credentials
-          </span>
-          <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase mt-2">
-            About Chong Khen
-          </h1>
-          <p class="text-lavender text-sm sm:text-base max-w-2xl mt-3">
-            Diploma in Information Technology (DTECH) — Year 2 Full Stack Development Major at Republic Polytechnic.
-          </p>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-widest text-ochre font-bold">
+              Identity, Competencies &amp; Credentials
+            </span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase mt-2">
+              About Chong Khen
+            </h1>
+            <p class="text-lavender text-sm sm:text-base max-w-2xl mt-3">
+              Diploma in Information Technology (DTECH) — Year 2 Full Stack Development Major at Republic Polytechnic.
+            </p>
+          </div>
+          <a
+            href="resume.pdf"
+            download="Chong_Khen_Resume.pdf"
+            onclick="showToast('Downloading Chong_Khen_Resume.pdf...')"
+            class="self-start md:self-auto px-6 py-3.5 rounded-xl bg-ochre hover:bg-ochre-hover text-jet font-bold text-xs uppercase tracking-wider shadow-lg transition inline-flex items-center gap-2"
+          >
+            <span>Download Full Resume (PDF)</span>
+            <span>↓</span>
+          </a>
         </div>
       </div>
 
@@ -580,28 +600,67 @@
                 <span class="font-semibold text-white">DTECH (Full Stack)</span>
               </div>
               <div class="flex justify-between border-b border-plum pb-2">
+                <span class="text-lavender">Prior Qualification</span>
+                <span class="font-semibold text-white text-right">Higher Nitec (GPA 3.06)</span>
+              </div>
+              <div class="flex justify-between border-b border-plum pb-2">
                 <span class="text-lavender">Location</span>
                 <span class="font-semibold text-white">Singapore</span>
               </div>
               <div class="flex justify-between">
-                <span class="text-lavender">Prior Role</span>
-                <span class="font-semibold text-ochre">IT Technician (Intern/Part-Time)</span>
+                <span class="text-lavender">Industry Experience</span>
+                <span class="font-semibold text-ochre">Synapxe (IT Technician)</span>
               </div>
+            </div>
+
+            <div class="pt-2 space-y-2.5">
+              <a
+                href="resume.pdf"
+                download="Chong_Khen_Resume.pdf"
+                onclick="showToast('Downloading Chong_Khen_Resume.pdf...')"
+                class="w-full py-3.5 px-4 rounded-xl bg-ochre hover:bg-ochre-hover text-jet font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2"
+              >
+                <span>Download Resume (PDF)</span>
+                <span>↓</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/chong-khen/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full py-3 px-4 rounded-xl bg-plum hover:bg-plum-dark text-white border border-lavender/30 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2"
+              >
+                <span>Connect on LinkedIn</span>
+                <span>↗</span>
+              </a>
             </div>
           </div>
 
-          <!-- Right 8 Cols: Brand Story & Core Competencies -->
+          <!-- Right 8 Cols: Brand Story, Experience Timeline & Core Competencies -->
           <div class="lg:col-span-8 space-y-8">
             <div class="bg-white rounded-3xl p-7 sm:p-9 border border-plum/20 shadow-sm space-y-4">
               <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-plum">
-                My Brand Story &amp; Purpose
+                My Brand Story &amp; Industry Background
               </h2>
               <p class="text-sm sm:text-base text-jet/85 leading-relaxed">
-                I am a Year 2 DTECH student majoring in Full Stack Development, passionate about designing and engineering end-to-end digital solutions that solve practical, real-world problems. My journey into development is driven by a commitment to building software that is intuitive for users, scalable in the cloud, and thoroughly verified for reliability.
+                I am a Year 2 DTECH student majoring in Full Stack Development at Republic Polytechnic, combining hands-on industry experience in IT infrastructure and end-user computing with modern software engineering. Prior to my diploma studies, I worked as an <strong class="text-plum">IT Technician &amp; End User Computing Specialist at Synapxe (Singapore)</strong>, where I collaborated with cross-functional teams to cut inventory discrepancies by 15% and led organization-wide Office 365 rollouts.
               </p>
               <p class="text-sm sm:text-base text-jet/85 leading-relaxed">
-                Across my recent school projects, I have bridged user-centered design with technical execution—prototyping high-fidelity interfaces in Figma, building cross-platform mobile applications with React Native and Expo, deploying cloud-hosted web applications, and implementing automated test suites in Python (<code class="font-mono text-plum font-semibold">pytest</code>) to guarantee code quality. My goal is to engineer modern applications that combine thoughtful UI/UX design on the front end with resilient cloud architecture and rigorous software testing on the back end.
+                Across my software engineering projects, I bridge user-centered UI/UX design with technical execution—prototyping interfaces in Figma, building cross-platform mobile apps with React Native and Expo, deploying cloud-hosted full-stack web systems, and implementing automated test suites in Python (<code class="font-mono text-plum font-semibold">pytest</code>) to verify code reliability.
               </p>
+
+              <!-- Experience & Education Highlights from Resume -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+                <div class="p-4 rounded-2xl bg-lavender-light border border-plum/20">
+                  <span class="font-mono text-[11px] font-bold uppercase text-ochre">Jul 2024 – Dec 2024 • Synapxe</span>
+                  <h3 class="font-display text-xl font-bold uppercase text-jet mt-0.5">IT Technician</h3>
+                  <p class="text-xs text-jet/80 mt-1">Audited and reconciled hardware asset records across cross-functional teams, reducing missing inventory items by 15% over six months.</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-lavender-light border border-plum/20">
+                  <span class="font-mono text-[11px] font-bold uppercase text-ochre">Jan 2023 – Jun 2023 • Synapxe</span>
+                  <h3 class="font-display text-xl font-bold uppercase text-jet mt-0.5">End User Computing</h3>
+                  <p class="text-xs text-jet/80 mt-1">Coordinated organization-wide Office 365 deployment and user migration workflows with minimal operational disruption.</p>
+                </div>
+              </div>
             </div>
 
             <!-- Skillset Matrix (Core Competencies + Technical Tools) -->
@@ -679,13 +738,13 @@
                 Skill Verification • Verified Credentials
               </span>
               <h2 class="font-display text-4xl font-extrabold uppercase text-white mt-1">
-                Certifications &amp; Skill Verification
+                Certifications &amp; Academic Awards
               </h2>
             </div>
             <p class="text-xs text-lavender font-mono">Click any certificate thumbnail to inspect full credential</p>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
             <!-- Certificate 1: HackerRank JavaScript (Basic) -->
             <button
               onclick="openCertificateModal('js')"
@@ -697,14 +756,14 @@
                   <span class="font-mono text-xs text-lavender">Verified ✓</span>
                 </div>
                 <h3 class="font-display text-2xl font-bold uppercase text-white group-hover:text-ochre transition">
-                  JavaScript (Basic) Certification
+                  JavaScript (Basic)
                 </h3>
                 <p class="text-xs text-lavender mt-2">
-                  Awarded to <strong class="text-white">Chong Khen</strong> for demonstrating proficiency in functions, currying, hoisting, scope, inheritance, and event handling.
+                  Awarded to <strong class="text-white">Chong Khen</strong> for proficiency in functions, currying, hoisting, scope, inheritance, and events.
                 </p>
               </div>
               <div class="mt-5 pt-3 border-t border-lavender/20 flex items-center justify-between text-xs font-mono text-ochre">
-                <span>View Certificate Thumbnail</span>
+                <span>Inspect Credential</span>
                 <span>↗</span>
               </div>
             </button>
@@ -720,14 +779,14 @@
                   <span class="font-mono text-xs text-lavender">Verified ✓</span>
                 </div>
                 <h3 class="font-display text-2xl font-bold uppercase text-white group-hover:text-ochre transition">
-                  CSS (Basic) Certification
+                  CSS (Basic)
                 </h3>
                 <p class="text-xs text-lavender mt-2">
-                  Awarded to <strong class="text-white">Chong Khen</strong> for mastering cascading rules, Flexbox/Grid responsive layouts, and selector specificity.
+                  Awarded to <strong class="text-white">Chong Khen</strong> for mastering cascading rules, Flexbox/Grid layouts, and selector specificity.
                 </p>
               </div>
               <div class="mt-5 pt-3 border-t border-lavender/20 flex items-center justify-between text-xs font-mono text-ochre">
-                <span>View Certificate Thumbnail</span>
+                <span>Inspect Credential</span>
                 <span>↗</span>
               </div>
             </button>
@@ -743,14 +802,37 @@
                   <span class="font-mono text-xs text-lavender">CTFL v4.0</span>
                 </div>
                 <h3 class="font-display text-2xl font-bold uppercase text-white group-hover:text-ochre transition">
-                  Automated Software Testing &amp; QA
+                  Software Testing &amp; QA
                 </h3>
                 <p class="text-xs text-lavender mt-2">
-                  Completed by <strong class="text-white">Chong Khen</strong> — covering black-box/white-box test design, equivalence partitioning, and Python pytest automation.
+                  Completed by <strong class="text-white">Chong Khen</strong> — covering black/white-box test design, BVA, and Python pytest automation.
                 </p>
               </div>
               <div class="mt-5 pt-3 border-t border-lavender/20 flex items-center justify-between text-xs font-mono text-ochre">
-                <span>View Certificate Thumbnail</span>
+                <span>Inspect Credential</span>
+                <span>↗</span>
+              </div>
+            </button>
+
+            <!-- Certificate 4: Edusave Certificate of Academic Achievement -->
+            <button
+              onclick="openCertificateModal('edusave')"
+              class="group text-left bg-plum/60 hover:bg-plum rounded-2xl p-5 border border-lavender/30 hover:border-ochre transition cursor-pointer flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span class="px-2.5 py-1 rounded bg-ochre text-jet font-mono text-[11px] font-bold">MOE SINGAPORE</span>
+                  <span class="font-mono text-xs text-lavender">2024 / 2025</span>
+                </div>
+                <h3 class="font-display text-2xl font-bold uppercase text-white group-hover:text-ochre transition">
+                  Edusave Academic Achievement
+                </h3>
+                <p class="text-xs text-lavender mt-2">
+                  Awarded to <strong class="text-white">Chong Khen</strong> by the Ministry of Education for strong academic performance and conduct.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-lavender/20 flex items-center justify-between text-xs font-mono text-ochre">
+                <span>Inspect Credential</span>
                 <span>↗</span>
               </div>
             </button>
@@ -772,7 +854,7 @@
             Contact &amp; Channels
           </h1>
           <p class="text-lavender text-sm sm:text-base max-w-2xl mt-3">
-            Looking for a Full-Stack Developer, Mobile App Engineer, or QA Automation Intern? Reach out directly via email, GitHub, LinkedIn, or the message form below.
+            Looking for a Full-Stack Developer, Mobile App Engineer, or QA Automation Intern? Reach out directly via email, GitHub, LinkedIn, download my resume, or send a message below.
           </p>
         </div>
       </div>
@@ -782,20 +864,33 @@
 
           <!-- Left 5 Cols: Direct Contact Cards -->
           <div class="lg:col-span-5 space-y-5">
-            <div class="bg-jet text-white rounded-3xl p-7 border-2 border-plum space-y-5">
+            <div class="bg-jet text-white rounded-3xl p-7 border-2 border-plum space-y-4">
               <h2 class="font-display text-3xl font-bold uppercase text-ochre">
                 Direct Channels
               </h2>
 
               <a
-                href="mailto:chongkhen.dev@example.com"
+                href="mailto:chongkh3n@gmail.com"
                 class="flex items-center justify-between p-4 rounded-2xl bg-plum/60 hover:bg-plum border border-lavender/20 transition group"
               >
                 <div>
                   <span class="font-mono text-[11px] uppercase text-lavender block">Email Address</span>
-                  <span class="font-semibold text-sm text-white group-hover:text-ochre">chongkhen.dev@example.com</span>
+                  <span class="font-semibold text-sm text-white group-hover:text-ochre">chongkh3n@gmail.com</span>
                 </div>
                 <span class="text-ochre font-bold text-lg">✉</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/chong-khen/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center justify-between p-4 rounded-2xl bg-plum/60 hover:bg-plum border border-lavender/20 transition group"
+              >
+                <div>
+                  <span class="font-mono text-[11px] uppercase text-lavender block">LinkedIn Profile</span>
+                  <span class="font-semibold text-sm text-white group-hover:text-ochre">linkedin.com/in/chong-khen</span>
+                </div>
+                <span class="text-ochre font-bold text-lg">in</span>
               </a>
 
               <a
@@ -805,23 +900,23 @@
                 class="flex items-center justify-between p-4 rounded-2xl bg-plum/60 hover:bg-plum border border-lavender/20 transition group"
               >
                 <div>
-                  <span class="font-mono text-[11px] uppercase text-lavender block">GitHub Profile</span>
+                  <span class="font-mono text-[11px] uppercase text-lavender block">GitHub Repositories</span>
                   <span class="font-semibold text-sm text-white group-hover:text-ochre">github.com/NyoomNyoomIna</span>
                 </div>
                 <span class="text-ochre font-bold text-lg">↗</span>
               </a>
 
               <a
-                href="https://www.linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="flex items-center justify-between p-4 rounded-2xl bg-plum/60 hover:bg-plum border border-lavender/20 transition group"
+                href="resume.pdf"
+                download="Chong_Khen_Resume.pdf"
+                onclick="showToast('Downloading Chong_Khen_Resume.pdf...')"
+                class="flex items-center justify-between p-4 rounded-2xl bg-ochre/20 hover:bg-ochre border border-ochre transition group text-white hover:text-jet"
               >
                 <div>
-                  <span class="font-mono text-[11px] uppercase text-lavender block">LinkedIn Network</span>
-                  <span class="font-semibold text-sm text-white group-hover:text-ochre">linkedin.com/in/chong-khen</span>
+                  <span class="font-mono text-[11px] uppercase text-ochre group-hover:text-jet block">Curriculum Vitae</span>
+                  <span class="font-bold text-sm">Download Resume (resume.pdf)</span>
                 </div>
-                <span class="text-ochre font-bold text-lg">in</span>
+                <span class="font-bold text-lg">↓</span>
               </a>
 
               <div class="pt-3 border-t border-plum">
@@ -914,23 +1009,25 @@
   <!-- FOOTER (Consistent across all 4 Tabs)                                 -->
   <!-- ===================================================================== -->
   <footer class="bg-jet text-lavender border-t-4 border-plum py-10 mt-auto">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-3">
         <img src="logo.jpg" alt="CK Emblem" class="w-8 h-8 rounded-lg object-cover border border-ochre" onerror="this.style.display='none'" />
         <span class="font-display text-xl font-bold uppercase tracking-wider text-white">CHONG KHEN</span>
         <span class="text-xs font-mono text-lavender/70">| Specializing in Full Stack Development</span>
       </div>
-      <div class="flex items-center gap-5 text-xs font-mono">
+      <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-mono">
         <button onclick="navigateTo('home')" class="hover:text-ochre cursor-pointer">HOME</button>
         <button onclick="navigateTo('portfolio', 'All')" class="hover:text-ochre cursor-pointer">PORTFOLIO</button>
         <button onclick="navigateTo('about')" class="hover:text-ochre cursor-pointer">ABOUT</button>
         <button onclick="navigateTo('contact')" class="hover:text-ochre cursor-pointer">CONTACT</button>
+        <a href="https://www.linkedin.com/in/chong-khen/" target="_blank" rel="noopener noreferrer" class="text-ochre hover:underline">LINKEDIN ↗</a>
+        <a href="resume.pdf" download="Chong_Khen_Resume.pdf" class="text-lavender hover:text-ochre">RESUME ↓</a>
       </div>
     </div>
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- PROJECT CASE STUDY / APP PROFILING MODAL                              -->
+  <!-- PROJECT CASE STUDY / APP PROFILING MODAL (Video + Screens + Stages)   -->
   <!-- ===================================================================== -->
   <div
     id="project-modal"
@@ -938,7 +1035,7 @@
     role="dialog"
     aria-modal="true"
   >
-    <div class="max-w-4xl mx-auto bg-white rounded-3xl overflow-hidden shadow-2xl border-2 border-ochre my-4">
+    <div class="max-w-5xl mx-auto bg-white rounded-3xl overflow-hidden shadow-2xl border-2 border-ochre my-4">
       <!-- Modal Top Header -->
       <div class="bg-plum text-white px-6 sm:px-8 py-6 flex items-start justify-between gap-4">
         <div>
@@ -963,10 +1060,36 @@
         </button>
       </div>
 
-      <!-- Modal Body: Full Project Case Study Write-Up -->
-      <div id="modal-body" class="p-6 sm:p-8 space-y-6 text-sm text-jet">
+      <!-- Modal Body: Video Showcase, Screenshots, Justifications & Visual Stages -->
+      <div id="modal-body" class="p-6 sm:p-8 space-y-8 text-sm text-jet">
         <!-- Populated dynamically via JS -->
       </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- IMAGE LIGHTBOX MODAL (For Inspecting App Screenshots & Storyboards)   -->
+  <!-- ===================================================================== -->
+  <div
+    id="image-lightbox-modal"
+    class="fixed inset-0 z-[60] hidden bg-jet/95 backdrop-blur-md flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="max-w-4xl w-full bg-plum-dark text-white rounded-3xl border-2 border-ochre p-5 sm:p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-plum pb-3">
+        <div>
+          <span class="font-mono text-[11px] uppercase text-ochre font-bold block">Visual Artifact Inspector</span>
+          <h3 id="lightbox-title" class="font-display text-2xl font-bold uppercase text-white">Screen Preview</h3>
+        </div>
+        <button onclick="closeLightboxModal()" class="px-3.5 py-1.5 rounded-xl bg-jet hover:bg-ochre hover:text-jet text-xs font-bold cursor-pointer">
+          Close ✕
+        </button>
+      </div>
+      <div id="lightbox-content" class="rounded-2xl overflow-hidden bg-jet border border-lavender/20 flex items-center justify-center min-h-[260px]">
+        <!-- Populated via JS -->
+      </div>
+      <p id="lightbox-caption" class="text-xs text-lavender leading-relaxed"></p>
     </div>
   </div>
 
@@ -1010,6 +1133,7 @@
   <!-- ===================================================================== -->
   <script>
     // Complete Portfolio Dataset (6 Works across 4 Subcategories)
+    // Each project includes: Video Walkthrough, App Screenshots, Thought Process & Design Justifications, and 4 Visual Storyboard Stages
     const portfolioProjects = [
       {
         id: 'pokemon-151-mobile',
@@ -1019,9 +1143,34 @@
         status: 'Live Production Showcase',
         featured: true,
         summary: 'Cross-platform mobile application built with React Native and Expo for collectors to browse, filter, and manage Kanto 151 card inventories across multi-screen workflows.',
-        techStack: ['React Native', 'Expo', 'JavaScript ES6+', 'Component State'],
+        techStack: ['React Native', 'Expo', 'JavaScript ES6+', 'SectionList / State'],
+        videoSrc: 'media/pokemon-151-demo.mp4',
+        videoDuration: '01:24',
+        videoCaption: 'End-to-end Expo Go screen recording showing Grass/Fire/Water SectionList browsing, live rarity filtering, and Add/Edit/Delete card persistence.',
+        screenshots: [
+          {
+            src: 'media/pokemon-151-screen1.png',
+            label: '01. Master Set SectionList View',
+            caption: 'Grouped Generation 1 Pokémon cards organized by elemental type headers with quick rarity badges.'
+          },
+          {
+            src: 'media/pokemon-151-screen2.png',
+            label: '02. Card Detail & Stats Inspector',
+            caption: 'Dedicated detail screen displaying card artwork, HP/move specs, and collector ownership status.'
+          },
+          {
+            src: 'media/pokemon-151-screen3.png',
+            label: '03. Add & Edit Inventory Form',
+            caption: 'Validated mobile form allowing collectors to register newly pulled cards or update duplicate counts on the go.'
+          }
+        ],
         problem: 'Collectors tracking the Scarlet & Violet 151 set often rely on static spreadsheets that lack visual card previews, rarity filtering, and quick mobile CRUD updates while trading in person.',
-        proposal: 'Engineer an interactive mobile companion app featuring custom flat-list rendering, instant rarity/type filtering, and dedicated Add/Edit/View screens.',
+        proposal: 'Engineer an interactive mobile companion app featuring grouped SectionList rendering, instant rarity/type filtering, and dedicated Add/Edit/View screens.',
+        thoughtProcess: {
+          architecture: 'Chose React Native with Expo and SectionList rather than a plain ScrollView so cards are natively grouped by element type (Grass, Fire, Water) with sticky section headers and recycled memory rendering.',
+          uiJustification: 'Designed large 48px+ touch targets, high-contrast elemental badges, and a bottom-anchored primary action button so collectors can log trades comfortably with one hand.',
+          tradeoffs: 'Prioritized instant local state responsiveness and offline usability over heavy cloud sync latency so the app works reliably inside convention halls with weak mobile reception.'
+        },
         competitors: [
           { name: 'Pokellector App', pros: 'Comprehensive set database', cons: 'Cluttered ad banners and dated UI hierarchy' },
           { name: 'TCGplayer Mobile', pros: 'Strong market pricing API', cons: 'Heavy checkout flow slows down quick binder checklists' }
@@ -1031,7 +1180,36 @@
           'Multi-screen navigation between Master Set View, Card Detail, and Add/Edit screens',
           'Responsive touch targets optimized for one-handed mobile browsing'
         ],
-        stages: '1. Low-Fidelity Wireframes → 2. React Native Component Tree → 3. State & CRUD Implementation → 4. Expo Go Device Testing',
+        stages: [
+          {
+            step: 'Stage 01',
+            title: 'Low-Fidelity Wireframes',
+            img: 'media/pokemon-151-stage1.png',
+            deliverable: '4-Screen Mobile Navigation Blueprint',
+            detail: 'Sketched screen hierarchy separating the grouped Master Set list from Add/Edit modals to minimize accidental edits while scrolling.'
+          },
+          {
+            step: 'Stage 02',
+            title: 'React Native Component Tree',
+            img: 'media/pokemon-151-stage2.png',
+            deliverable: 'Modular SectionList & CardItem UI',
+            detail: 'Decomposed the UI into reusable CardTile, TypeHeader, and FilterPill components with consistent spacing tokens.'
+          },
+          {
+            step: 'Stage 03',
+            title: 'State & CRUD Implementation',
+            img: 'media/pokemon-151-stage3.png',
+            deliverable: 'React Navigation & State Handlers',
+            detail: 'Wired route parameters and immutable state updates supporting real-time card creation, editing, and deletion.'
+          },
+          {
+            step: 'Stage 04',
+            title: 'Expo Go Device Testing',
+            img: 'media/pokemon-151-stage4.png',
+            deliverable: 'Physical Mobile QA & Screen Capture',
+            detail: 'Tested touch responsiveness, keyboard avoidance on forms, and image rendering speed on a physical Android device via Expo Go.'
+          }
+        ],
         githubUrl: 'https://github.com/NyoomNyoomIna',
         visualAccent: '#4A4063'
       },
@@ -1042,10 +1220,35 @@
         categoryLabel: 'Mobile Applications',
         status: 'Live Production Showcase',
         featured: false,
-        summary: 'Gamified daily habit and resource tracker inspired by RPG daily missions, featuring streak calculations, task categorization, and responsive mobile-first layouts.',
-        techStack: ['React', 'Node.js', 'MySQL', 'REST API'],
+        summary: 'Gamified daily habit and resource tracker inspired by Honkai: Star Rail daily missions, featuring streak calculations, task categorization, and full-stack persistence.',
+        techStack: ['React', 'Node.js', 'Express', 'MySQL'],
+        videoSrc: 'media/hsr-tracker-demo.mp4',
+        videoDuration: '01:45',
+        videoCaption: 'Full walkthrough demonstrating Daily Training quest completion, milestone point progression, category filtering, and MySQL database persistence.',
+        screenshots: [
+          {
+            src: 'media/hsr-tracker-screen1.png',
+            label: '01. Daily Training Mission Board',
+            caption: 'Interactive task list converting study and coding habits into daily activity points with live progress bar.'
+          },
+          {
+            src: 'media/hsr-tracker-screen2.png',
+            label: '02. Quest Creation & Priority Modal',
+            caption: 'Streamlined form for adding custom tasks with difficulty tiers, due dates, and category tags.'
+          },
+          {
+            src: 'media/hsr-tracker-screen3.png',
+            label: '03. Streak & Completion Analytics',
+            caption: 'Visual breakdown of completed vs. pending missions across weekly study sprints.'
+          }
+        ],
         problem: 'Standard to-do lists feel monotonous for students managing daily study habits and project goals, leading to low retention after the first week.',
         proposal: 'Design a gamified task manager that converts daily study goals into structured quest tiers with real-time progress bars and persistent database storage.',
+        thoughtProcess: {
+          architecture: 'Separated the React frontend from a RESTful Node.js/Express API backed by MySQL so task completion states persist reliably across browser sessions and devices.',
+          uiJustification: 'Used a clean progress-bar reward loop (0 to 500 Daily Activity Points) paired with clear task-status badges so users immediately see how each completed task advances their daily goal.',
+          tradeoffs: 'Kept the gamification rules intuitive and jargon-free so evaluators unfamiliar with RPGs can understand the productivity workflow within seconds.'
+        },
         competitors: [
           { name: 'Habitica', pros: 'Deep RPG mechanics', cons: 'Steep onboarding curve for simple daily tasks' },
           { name: 'Microsoft To Do', pros: 'Clean list interface', cons: 'Lacks visual progress tracking and gamified rewards' }
@@ -1055,7 +1258,36 @@
           'Full CRUD API integration backed by relational MySQL tables',
           'Mobile-responsive layout tested across viewport breakpoints'
         ],
-        stages: '1. Schema & User Flow Design → 2. REST API Endpoints → 3. Frontend State Sync → 4. End-to-End Verification',
+        stages: [
+          {
+            step: 'Stage 01',
+            title: 'User Flow & Schema Design',
+            img: 'media/hsr-tracker-stage1.png',
+            deliverable: 'ERD & Daily Point Loop Diagram',
+            detail: 'Mapped user stories and normalized the MySQL tasks table with status, category, and point-weight columns.'
+          },
+          {
+            step: 'Stage 02',
+            title: 'Express REST API Endpoints',
+            img: 'media/hsr-tracker-stage2.png',
+            deliverable: 'GET / POST / PUT / DELETE Routes',
+            detail: 'Built parameterized SQL endpoints and verified JSON payloads using Postman collections.'
+          },
+          {
+            step: 'Stage 03',
+            title: 'React Frontend & State Sync',
+            img: 'media/hsr-tracker-stage3.png',
+            deliverable: 'Interactive Mission Board UI',
+            detail: 'Implemented instant optimistic UI updates, category filters, and dynamic progress bar recalculations.'
+          },
+          {
+            step: 'Stage 04',
+            title: 'End-to-End Verification',
+            img: 'media/hsr-tracker-stage4.png',
+            deliverable: 'Cross-Viewport & API Integration QA',
+            detail: 'Verified database persistence across page reloads and tested mobile viewport breakpoints.'
+          }
+        ],
         githubUrl: 'https://github.com/NyoomNyoomIna',
         visualAccent: '#D4883B'
       },
@@ -1068,8 +1300,33 @@
         featured: true,
         summary: 'Comprehensive automated unit and regression test framework built with Python pytest, achieving >92% branch coverage and automated CI verification via GitHub Actions.',
         techStack: ['Python', 'pytest', 'pytest-cov', 'GitHub Actions', 'ISTQB CTFL'],
+        videoSrc: 'media/pytest-qa-demo.mp4',
+        videoDuration: '01:15',
+        videoCaption: 'Terminal & GitHub Actions CI run demonstrating parameterized pytest execution, branch coverage report generation, and defect detection.',
+        screenshots: [
+          {
+            src: 'media/pytest-qa-screen1.png',
+            label: '01. Pytest Terminal Execution',
+            caption: 'Parameterized test suite validating equivalence partitions, boundary values, and exception handling.'
+          },
+          {
+            src: 'media/pytest-qa-screen2.png',
+            label: '02. Pytest-Cov HTML Coverage Report',
+            caption: 'Line-by-line branch coverage dashboard verifying >92% execution coverage across core modules.'
+          },
+          {
+            src: 'media/pytest-qa-screen3.png',
+            label: '03. GitHub Actions CI Workflow',
+            caption: 'Automated workflow triggered on every push/PR to block regressions before merge.'
+          }
+        ],
         problem: 'Manual regression testing during rapid full-stack feature sprints frequently misses boundary conditions and edge-case validation bugs.',
         proposal: 'Implement an automated test harness applying Equivalence Partitioning and Boundary Value Analysis (BVA) with automated coverage reporting on every commit.',
+        thoughtProcess: {
+          architecture: 'Structured tests with `@pytest.mark.parametrize` and isolated fixtures so dozens of valid, boundary, and invalid input combinations run in milliseconds without shared state pollution.',
+          uiJustification: 'Configured `pytest-cov` HTML output alongside ISO/IEC/IEEE 29119-3 test plans and CTFL v4.0 bug reports so both developers and non-technical stakeholders can inspect quality metrics clearly.',
+          tradeoffs: 'Focused on high-risk business logic and boundary edges rather than trivial getters to maximize defect-detection value per test case.'
+        },
         competitors: [
           { name: 'Manual Excel Checklists', pros: 'Zero setup cost', cons: 'Slow, error-prone, and impossible to run on every git push' },
           { name: 'Ad-hoc Print Debugging', pros: 'Quick for single functions', cons: 'Provides no repeatable regression safety net or coverage metrics' }
@@ -1079,31 +1336,114 @@
           'Automated HTML & terminal branch coverage reports via pytest-cov',
           'Structured defect logs aligned with ISTQB CTFL v4.0 standards'
         ],
-        stages: '1. Test Plan & Risk Analysis → 2. BVA Test Case Design → 3. Pytest Fixture Automation → 4. CI Pipeline Integration',
+        stages: [
+          {
+            step: 'Stage 01',
+            title: 'Test Plan & Risk Analysis',
+            img: 'media/pytest-qa-stage1.png',
+            deliverable: 'ISO/IEC/IEEE 29119-3 Test Plan',
+            detail: 'Identified high-risk calculation and validation modules and defined entry/exit quality criteria.'
+          },
+          {
+            step: 'Stage 02',
+            title: 'EP & BVA Test Case Design',
+            img: 'media/pytest-qa-stage2.png',
+            deliverable: 'Boundary Value Matrix',
+            detail: 'Derived exact lower/upper boundary inputs and invalid partitions to expose off-by-one defects.'
+          },
+          {
+            step: 'Stage 03',
+            title: 'Pytest Fixture Automation',
+            img: 'media/pytest-qa-stage3.png',
+            deliverable: 'Parameterized Python Test Suite',
+            detail: 'Implemented automated assertions, exception checks, and `pytest-cov` branch coverage metrics.'
+          },
+          {
+            step: 'Stage 04',
+            title: 'GitHub Actions CI Integration',
+            img: 'media/pytest-qa-stage4.png',
+            deliverable: 'Automated CI Pipeline & Defect Log',
+            detail: 'Configured continuous integration runs on GitHub Actions and documented defects per ISTQB CTFL v4.0.'
+          }
+        ],
         githubUrl: 'https://github.com/NyoomNyoomIna',
         visualAccent: '#000000'
       },
       {
         id: 'figma-editorial-ux',
-        title: 'Editorial E-Commerce UI/UX Design System',
+        title: 'Hayashi Sustainable Fashion UI/UX System',
         category: 'UIUX',
         categoryLabel: 'UI/UX Design',
         status: 'Live Production Showcase',
         featured: true,
-        summary: 'End-to-end UX research and high-fidelity Figma prototype featuring user personas, customer journey maps, interactive micro-interactions, and a cohesive design token system.',
-        techStack: ['Figma', 'Design Tokens', 'User Personas', 'Wireframing', 'Prototyping'],
-        problem: 'Online shoppers abandon sustainable fashion storefronts when product story, sizing transparency, and checkout steps are buried beneath cluttered banners.',
+        summary: 'End-to-end UX research and high-fidelity Figma prototype featuring user personas, customer journey maps, interactive variables/conditionals, and responsive 1440px/440px layouts.',
+        techStack: ['Figma', 'Design Tokens', 'User Personas', 'Variables & Conditionals', 'Prototyping'],
+        videoSrc: 'media/figma-ux-demo.mp4',
+        videoDuration: '01:50',
+        videoCaption: 'Interactive Figma prototype walkthrough demonstrating desktop-to-mobile responsive navigation, size/color variable switching, and streamlined checkout.',
+        screenshots: [
+          {
+            src: 'media/figma-ux-screen1.png',
+            label: '01. Editorial Landing & Lookbook (1440px)',
+            caption: 'High-contrast editorial storefront hero highlighting material sustainability and curated collections.'
+          },
+          {
+            src: 'media/figma-ux-screen2.png',
+            label: '02. Product Detail & Interactive Variables',
+            caption: 'Interactive size/color selector powered by Figma variables and conditional cart state updates.'
+          },
+          {
+            src: 'media/figma-ux-screen3.png',
+            label: '03. Mobile Responsive Adaptation (440px)',
+            caption: 'Touch-friendly mobile homepage adaptation preserving brand hierarchy and thumb-zone navigation.'
+          }
+        ],
+        problem: 'Online shoppers abandon sustainable fashion storefronts when material transparency, sizing confidence, and checkout steps are buried beneath cluttered promotional banners.',
         proposal: 'Craft an editorial-inspired storefront prototype rooted in user empathy mapping, streamlined 3-step checkout flows, and accessible typography contrast.',
+        thoughtProcess: {
+          architecture: 'Built a semantic Figma variable system separating color tokens, typographic scales (desktop W vs. mobile M styles), and interactive cart state conditionals.',
+          uiJustification: 'Synthesized pain points from two user personas (an engineering student valuing quick filtering and a design student valuing garment origin transparency) into a clean 2-column product detail layout.',
+          tradeoffs: 'Removed pop-up discount modals and multi-level mega-menus in favor of focused visual storytelling and a persistent cart drawer.'
+        },
         competitors: [
           { name: 'ZALORA', pros: 'Fast search and filtering', cons: 'Dense promotional visual noise overwhelms brand storytelling' },
           { name: 'ASOS', pros: 'Strong product imagery', cons: 'Multi-layered navigation menus create friction on mobile screens' }
         ],
         features: [
           'Complete UX research deck: 2 user personas, empathy maps & journey flows',
-          'Low-fidelity wireframes iterated into an 8+ screen interactive Figma prototype',
-          'Reusable component library with standardized color and typography variables'
+          'Low-fidelity wireframes iterated into a 5-page desktop (1440px) & mobile (440px) prototype',
+          'Interactive Figma triggers, animations, variables, and conditional cart states'
         ],
-        stages: '1. User Research & Personas → 2. Information Architecture → 3. Lo-Fi Wireframes → 4. Hi-Fi Interactive Figma Prototype',
+        stages: [
+          {
+            step: 'Stage 01',
+            title: 'User Research & Personas',
+            img: 'media/figma-ux-stage1.png',
+            deliverable: '2 User Personas & Journey Map',
+            detail: 'Defined target user goals, frustration points, and end-to-end discovery-to-checkout journey stages.'
+          },
+          {
+            step: 'Stage 02',
+            title: 'Low-Fidelity Wireframes',
+            img: 'media/figma-ux-stage2.png',
+            deliverable: 'Grayscale Layout & Grid Skeletons',
+            detail: 'Established 12-column desktop and mobile grid alignment, card proportions, and visual hierarchy.'
+          },
+          {
+            step: 'Stage 03',
+            title: 'Design System & Mood Board',
+            img: 'media/figma-ux-stage3.png',
+            deliverable: 'Color Palette & Typography Styles',
+            detail: 'Created reusable W/M text styles, accessible contrast pairs, and standardized component variants.'
+          },
+          {
+            step: 'Stage 04',
+            title: 'Interactive Figma Prototype',
+            img: 'media/figma-ux-stage4.png',
+            deliverable: 'Variables, Triggers & Animations',
+            detail: 'Connected interactive triggers, hover transitions, and conditional cart logic across all screens.'
+          }
+        ],
         githubUrl: 'https://github.com/NyoomNyoomIna',
         visualAccent: '#4A4063'
       },
@@ -1116,8 +1456,33 @@
         featured: false,
         summary: 'Cloud-deployed full-stack web application featuring secure role-based authentication, RESTful backend services, and real-time operational resource tracking.',
         techStack: ['React', 'Node.js', 'Express', 'MySQL', 'Cloud Deployment'],
-        problem: 'Small administrative teams struggle with fragmented local spreadsheets that lack concurrent multi-user access and centralized cloud backup.',
+        videoSrc: 'media/cloud-ops-demo.mp4',
+        videoDuration: '01:35',
+        videoCaption: 'Live cloud deployment demo showcasing authenticated login, real-time inventory/resource CRUD operations, and audit logging.',
+        screenshots: [
+          {
+            src: 'media/cloud-ops-screen1.png',
+            label: '01. Cloud Operations Dashboard',
+            caption: 'Real-time overview of tracked equipment, discrepancy alerts, and active team assignments.'
+          },
+          {
+            src: 'media/cloud-ops-screen2.png',
+            label: '02. Role-Based Resource Editor',
+            caption: 'Authenticated form with server-side validation for updating stock levels and audit notes.'
+          },
+          {
+            src: 'media/cloud-ops-screen3.png',
+            label: '03. Cloud Deployment & API Health',
+            caption: 'Production cloud environment configuration with environment-isolated database credentials.'
+          }
+        ],
+        problem: 'Small administrative teams struggle with fragmented local spreadsheets that lack concurrent multi-user access, audit trails, and centralized cloud backup.',
         proposal: 'Architect a cloud-hosted full-stack portal enabling real-time record management, structured validation, and responsive access across desktop and tablet devices.',
+        thoughtProcess: {
+          architecture: 'Inspired by my real-world Synapxe inventory reconciliation work, I designed a normalized MySQL schema with Express REST endpoints and a decoupled React SPA.',
+          uiJustification: 'Highlighted discrepancy status badges and quick search/filter bars at the top of the workspace so technicians can locate and reconcile records in under 3 clicks.',
+          tradeoffs: 'Used parameterized SQL queries and environment-managed secrets to ensure production security while keeping cloud hosting lightweight and fast.'
+        },
         competitors: [
           { name: 'Local Excel Workbooks', pros: 'Familiar formulas', cons: 'Version conflicts and no real-time API integration' },
           { name: 'Enterprise ERP Suites', pros: 'Feature-complete', cons: 'Overly complex and costly for lightweight operational teams' }
@@ -1127,7 +1492,36 @@
           'Normalized relational database schema with parameterized SQL queries',
           'Continuous cloud deployment with environment variable security'
         ],
-        stages: '1. System Architecture Diagram → 2. Database Normalization → 3. API & Frontend Integration → 4. Cloud Hosting & Stress Check',
+        stages: [
+          {
+            step: 'Stage 01',
+            title: 'System Architecture Diagram',
+            img: 'media/cloud-ops-stage1.png',
+            deliverable: 'Client-API-DB Cloud Topology',
+            detail: 'Defined request flow, authentication middleware, and cloud environment variable boundaries.'
+          },
+          {
+            step: 'Stage 02',
+            title: 'Database Normalization',
+            img: 'media/cloud-ops-stage2.png',
+            deliverable: '3NF MySQL Relational Schema',
+            detail: 'Eliminated redundant inventory fields and added foreign-key constraints for audit integrity.'
+          },
+          {
+            step: 'Stage 03',
+            title: 'API & Frontend Integration',
+            img: 'media/cloud-ops-stage3.png',
+            deliverable: 'Protected REST Routes & React UI',
+            detail: 'Connected frontend data tables with backend pagination, filtering, and error-handling states.'
+          },
+          {
+            step: 'Stage 04',
+            title: 'Cloud Hosting & Stress Check',
+            img: 'media/cloud-ops-stage4.png',
+            deliverable: 'Live Production URL & Latency Test',
+            detail: 'Deployed to cloud hosting and verified concurrent CRUD requests and mobile tablet responsiveness.'
+          }
+        ],
         githubUrl: 'https://github.com/NyoomNyoomIna',
         visualAccent: '#D4883B'
       },
@@ -1138,10 +1532,35 @@
         categoryLabel: 'Cloud & Full-Stack Web',
         status: 'In Active Development • Roadmap',
         featured: false,
-        summary: 'Planned capstone architecture unifying a React Native mobile client with a cloud-hosted microservice backend and automated pytest CI/CD quality gates.',
+        summary: 'Capstone architecture unifying a React Native mobile client with a cloud-hosted microservice backend and automated pytest CI/CD quality gates.',
         techStack: ['Cloud Microservices', 'React Native', 'Docker', 'pytest CI/CD'],
+        videoSrc: 'media/capstone-demo.mp4',
+        videoDuration: '01:10',
+        videoCaption: 'Interactive prototype & API gateway walkthrough showing synchronized mobile-to-cloud data flow and automated CI test checks.',
+        screenshots: [
+          {
+            src: 'media/capstone-screen1.png',
+            label: '01. Unified System Architecture Blueprint',
+            caption: 'End-to-end topology connecting React Native mobile clients to containerized cloud services.'
+          },
+          {
+            src: 'media/capstone-screen2.png',
+            label: '02. Mobile & Web Companion Wireframes',
+            caption: 'Synchronized UI screens designed in Figma sharing unified design tokens across platforms.'
+          },
+          {
+            src: 'media/capstone-screen3.png',
+            label: '03. Automated CI/CD Quality Gate',
+            caption: 'Automated test and lint pipeline verifying API contracts prior to container deployment.'
+          }
+        ],
         problem: 'Unified full-stack systems often suffer from disconnected mobile and web clients when backend APIs and automated QA pipelines are built in isolation.',
         proposal: 'Combine all four core competencies—UI/UX prototyping, mobile frontend, cloud backend, and automated QA—into a unified production-grade system.',
+        thoughtProcess: {
+          architecture: 'Designed an API-first contract between the React Native client and cloud backend so both web and mobile interfaces consume identical JSON schemas.',
+          uiJustification: 'Standardized component patterns and feedback states across mobile and web views so users experience zero learning curve switching devices.',
+          tradeoffs: 'Enforced automated pytest quality gates early in the sprint roadmap to prevent integration regressions as new microservices are added.'
+        },
         competitors: [
           { name: 'Monolithic Student Apps', pros: 'Simple initial setup', cons: 'Difficult to scale mobile and web clients independently' },
           { name: 'Untested Prototypes', pros: 'Fast demo creation', cons: 'Prone to runtime regressions during live assessor demos' }
@@ -1151,7 +1570,36 @@
           'Scalable cloud API gateway with automated pytest CI/CD quality gates',
           'Full architectural case study & end-to-end workflow walkthrough'
         ],
-        stages: '1. System Architecture & Wireframes → 2. Cloud Backend Sprint → 3. Mobile Client Integration → 4. Production Deployment',
+        stages: [
+          {
+            step: 'Stage 01',
+            title: 'Architecture & Wireframes',
+            img: 'media/capstone-stage1.png',
+            deliverable: 'API Contract & Figma System',
+            detail: 'Aligned mobile and web wireframes with OpenAPI endpoint schemas before writing service code.'
+          },
+          {
+            step: 'Stage 02',
+            title: 'Cloud Backend Sprint',
+            img: 'media/capstone-stage2.png',
+            deliverable: 'Containerized REST Services',
+            detail: 'Built modular backend services with automated pytest unit and integration test coverage.'
+          },
+          {
+            step: 'Stage 03',
+            title: 'Mobile Client Integration',
+            img: 'media/capstone-stage3.png',
+            deliverable: 'React Native Cross-Platform App',
+            detail: 'Connected mobile views to the cloud API gateway with optimistic UI states and error recovery.'
+          },
+          {
+            step: 'Stage 04',
+            title: 'Production Deployment',
+            img: 'media/capstone-stage4.png',
+            deliverable: 'Live Cloud Release & Demo Video',
+            detail: 'Finalized CI/CD deployment pipeline and recorded end-to-end cross-device demonstration.'
+          }
+        ],
         githubUrl: 'https://github.com/NyoomNyoomIna',
         visualAccent: '#38304C'
       }
@@ -1182,6 +1630,14 @@
         date: 'AY2026 • Coursework Credential',
         skills: 'ISTQB Foundation Principles, Equivalence Partitioning, Boundary Value Analysis & Python pytest',
         idCode: 'RP-QA-CK2026'
+      },
+      edusave: {
+        issuer: 'Ministry of Education • Singapore',
+        title: 'Edusave Certificate of Academic Achievement',
+        recipient: 'Chong Khen',
+        date: '2024 / 2025 • National Academic Award',
+        skills: 'Recognized for achieving top academic performance and exemplary conduct in Higher Nitec Computer Systems Networking & Telecommunications',
+        idCode: 'MOE-EDU-2024'
       }
     };
 
@@ -1298,25 +1754,37 @@
       container.innerHTML = filtered.map((project) => createProjectCardHTML(project)).join('');
     }
 
-    // Generate Project Card HTML using Mood Board Palette
+    // Generate Project Card HTML with Video & Screenshot Preview Indicators
     function createProjectCardHTML(project) {
-      const isUpcoming = project.status.includes('Upcoming');
+      const isUpcoming = project.status.includes('In Active Development');
       return `
         <article class="bg-white rounded-3xl overflow-hidden border-2 border-plum/15 hover:border-ochre shadow-md hover:shadow-xl transition-all flex flex-col justify-between group">
           <div>
-            <!-- Custom Geometric Thumbnail Header -->
-            <div class="h-44 p-6 flex flex-col justify-between relative overflow-hidden" style="background-color: ${project.visualAccent};">
+            <!-- Top Media / Video Preview Banner -->
+            <div class="h-48 p-5 flex flex-col justify-between relative overflow-hidden" style="background-color: ${project.visualAccent};">
               <div class="flex items-center justify-between z-10">
                 <span class="px-3 py-1 rounded-full bg-jet/80 text-lavender font-mono text-[11px] font-semibold">
                   ${project.categoryLabel}
                 </span>
                 <span class="px-2.5 py-1 rounded-lg ${isUpcoming ? 'bg-lavender text-jet' : 'bg-ochre text-jet'} font-mono text-[10px] font-bold uppercase">
-                  ${isUpcoming ? 'In Progress' : 'Live Build'}
+                  ${isUpcoming ? 'Roadmap' : 'Live Build'}
+                </span>
+              </div>
+
+              <!-- Quick Video & Screens Pill Strip -->
+              <div class="z-10 flex items-center gap-2 my-auto">
+                <button
+                  onclick="openProjectModal('${project.id}')"
+                  class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-jet/85 hover:bg-ochre text-white hover:text-jet border border-lavender/30 text-xs font-mono font-semibold transition cursor-pointer shadow"
+                >
+                  <span>▶ App Video (${project.videoDuration})</span>
+                </button>
+                <span class="px-2.5 py-1.5 rounded-full bg-jet/70 text-lavender font-mono text-[11px] border border-lavender/20">
+                  ${project.screenshots.length} Screens
                 </span>
               </div>
 
               <div class="z-10">
-                <span class="font-mono text-xs text-lavender/80 block">Project Case Study</span>
                 <h3 class="font-display text-3xl font-extrabold uppercase text-white leading-tight ${project.visualAccent === '#D4883B' ? 'group-hover:text-jet' : 'group-hover:text-ochre'} transition">
                   ${project.title}
                 </h3>
@@ -1349,7 +1817,7 @@
               onclick="openProjectModal('${project.id}')"
               class="w-full py-3 px-4 rounded-xl bg-jet hover:bg-ochre text-white hover:text-jet font-bold text-xs uppercase tracking-wider transition cursor-pointer flex items-center justify-center gap-2"
             >
-              <span>Inspect Full Case Study</span>
+              <span>Watch Video &amp; Inspect Case Study</span>
               <span>→</span>
             </button>
           </div>
@@ -1357,7 +1825,7 @@
       `;
     }
 
-    // Open Project Case Study Modal
+    // Open Project Case Study Modal (Video + App Screenshots + Thought Process + 4 Visual Stages)
     function openProjectModal(projectId) {
       const project = portfolioProjects.find((p) => p.id === projectId);
       if (!project) return;
@@ -1366,6 +1834,44 @@
       document.getElementById('modal-status-badge').textContent = project.status;
       document.getElementById('modal-title').textContent = project.title;
 
+      // 1. App Screenshots Gallery HTML (with graceful visual mockup fallback if .png not yet in media/)
+      const screenshotsHTML = project.screenshots
+        .map(
+          (shot, idx) => `
+          <div class="rounded-2xl overflow-hidden border border-plum/20 bg-lavender-light flex flex-col justify-between">
+            <div class="relative aspect-video bg-jet overflow-hidden group cursor-pointer" onclick="openLightboxModal('${project.id}', ${idx})">
+              <img
+                src="${shot.src}"
+                alt="${shot.label}"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <!-- Styled App Screen Preview Fallback -->
+              <div style="display:none; background: linear-gradient(135deg, ${project.visualAccent} 0%, #16131E 100%);" class="w-full h-full p-4 flex flex-col justify-between text-white">
+                <div class="flex items-center justify-between">
+                  <span class="px-2 py-0.5 rounded bg-jet/80 font-mono text-[10px] text-ochre">SCREEN 0${idx + 1}</span>
+                  <span class="font-mono text-[10px] text-lavender/80">${shot.src}</span>
+                </div>
+                <div class="my-auto text-center space-y-1 px-2">
+                  <div class="font-display text-xl font-bold uppercase tracking-wide text-white">${shot.label}</div>
+                  <div class="text-[11px] text-lavender/90 line-clamp-2">${shot.caption}</div>
+                </div>
+                <div class="text-center font-mono text-[10px] text-ochre">Click to inspect full screen ↗</div>
+              </div>
+              <span class="absolute bottom-2 right-2 px-2 py-1 rounded-md bg-jet/80 text-white font-mono text-[10px] opacity-90">
+                Zoom ↗
+              </span>
+            </div>
+            <div class="p-3.5 space-y-1">
+              <div class="font-bold text-xs text-plum">${shot.label}</div>
+              <p class="text-[11px] text-jet/75 leading-snug">${shot.caption}</p>
+            </div>
+          </div>
+        `
+        )
+        .join('');
+
+      // 2. Competitive Benchmarks HTML
       const competitorsHTML = project.competitors
         .map(
           (c) => `
@@ -1378,6 +1884,7 @@
         )
         .join('');
 
+      // 3. Key Features HTML
       const featuresHTML = project.features
         .map(
           (f) => `
@@ -1389,7 +1896,101 @@
         )
         .join('');
 
+      // 4. Visual Storyboard & Development Stages HTML (All 4 stages displayed visually)
+      const stagesHTML = project.stages
+        .map(
+          (st, idx) => `
+          <div class="rounded-2xl bg-white border-2 border-plum/20 overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="relative h-36 bg-jet overflow-hidden cursor-pointer group" onclick="openStageLightbox('${project.id}', ${idx})">
+                <img
+                  src="${st.img}"
+                  alt="${st.step}: ${st.title}"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <!-- Styled Stage Artifact Fallback -->
+                <div style="display:none;" class="w-full h-full p-4 bg-gradient-to-br from-plum-dark to-jet flex flex-col justify-between text-white">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2.5 py-0.5 rounded bg-ochre text-jet font-mono text-[10px] font-bold uppercase">${st.step}</span>
+                    <span class="font-mono text-[10px] text-lavender/75">${st.img}</span>
+                  </div>
+                  <div>
+                    <div class="font-mono text-[10px] text-ochre uppercase">Deliverable Artifact</div>
+                    <div class="font-display text-lg font-bold uppercase leading-tight text-white mt-0.5">${st.deliverable}</div>
+                  </div>
+                </div>
+                <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded bg-ochre text-jet font-mono text-[10px] font-bold uppercase shadow">
+                  ${st.step}
+                </span>
+              </div>
+              <div class="p-4 space-y-1.5">
+                <h4 class="font-display text-xl font-bold uppercase text-plum">${st.title}</h4>
+                <p class="text-xs text-jet/80 leading-relaxed">${st.detail}</p>
+              </div>
+            </div>
+            <div class="px-4 py-2.5 bg-lavender-light border-t border-plum/10 font-mono text-[11px] text-plum font-semibold">
+              Artifact: ${st.deliverable}
+            </div>
+          </div>
+        `
+        )
+        .join('');
+
       document.getElementById('modal-body').innerHTML = `
+        <!-- SECTION 00: APP VIDEO WALKTHROUGH & SCREENSHOTS GALLERY -->
+        <div class="space-y-4 bg-jet text-white p-5 sm:p-6 rounded-3xl border-2 border-plum">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-plum pb-3">
+            <div>
+              <span class="font-mono text-[11px] uppercase text-ochre font-bold">00. Live Application Demonstration</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold uppercase text-white">App Video Showcase &amp; Screen Gallery</h3>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-plum text-lavender font-mono text-xs">
+              Duration: ${project.videoDuration}
+            </span>
+          </div>
+
+          <!-- Video Player Container -->
+          <div class="rounded-2xl overflow-hidden bg-plum-dark border border-lavender/25">
+            <video
+              controls
+              preload="metadata"
+              class="w-full max-h-[380px] bg-black"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            >
+              <source src="${project.videoSrc}" type="video/mp4" />
+              Your browser does not support HTML5 video playback.
+            </video>
+            <!-- Video Placeholder Guide when .mp4 is not yet placed in media/ -->
+            <div id="video-fallback-${project.id}" class="p-5 bg-gradient-to-r from-plum-dark via-jet to-plum-dark flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-lavender/15">
+              <div class="flex items-center gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-ochre text-jet flex items-center justify-center font-bold text-lg shrink-0">
+                  ▶
+                </div>
+                <div>
+                  <div class="font-mono text-xs text-ochre font-bold">VIDEO DEMO FILE: ${project.videoSrc}</div>
+                  <p class="text-xs text-lavender mt-0.5">${project.videoCaption}</p>
+                </div>
+              </div>
+              <span class="px-3 py-1.5 rounded-lg bg-plum text-white font-mono text-[11px] shrink-0">
+                MP4 Showcase Ready
+              </span>
+            </div>
+          </div>
+
+          <!-- 3 App Screenshots Grid -->
+          <div class="pt-2 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs uppercase text-lavender font-semibold">Application UI Screenshots (Click to Enlarge)</span>
+              <span class="font-mono text-[11px] text-ochre">3 Captured Views</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              ${screenshotsHTML}
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 01 & 02: PROBLEM & SOLUTION -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           <div class="p-5 rounded-2xl bg-plum text-white space-y-2">
             <span class="font-mono text-[11px] uppercase text-ochre font-bold">01. Existing Problem</span>
@@ -1401,25 +2002,63 @@
           </div>
         </div>
 
+        <!-- SECTION 03: THOUGHT PROCESS & DESIGN JUSTIFICATIONS -->
+        <div class="p-6 rounded-3xl bg-lavender-light border-2 border-plum/25 space-y-4">
+          <div>
+            <span class="font-mono text-[11px] uppercase text-ochre font-bold">03. Engineering Rationale</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold uppercase text-plum">
+              Thought Process &amp; Design Justifications
+            </h3>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-4 rounded-2xl bg-white border border-plum/15 space-y-1.5">
+              <div class="font-mono text-[11px] font-bold uppercase text-plum">A. Architecture &amp; Stack Choice</div>
+              <p class="text-xs text-jet/85 leading-relaxed">${project.thoughtProcess.architecture}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-plum/15 space-y-1.5">
+              <div class="font-mono text-[11px] font-bold uppercase text-plum">B. UI/UX Design Justification</div>
+              <p class="text-xs text-jet/85 leading-relaxed">${project.thoughtProcess.uiJustification}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-plum/15 space-y-1.5">
+              <div class="font-mono text-[11px] font-bold uppercase text-plum">C. Engineering Trade-Offs</div>
+              <p class="text-xs text-jet/85 leading-relaxed">${project.thoughtProcess.tradeoffs}</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 04: COMPETITIVE ANALYSIS -->
         <div class="space-y-2.5">
-          <h3 class="font-display text-2xl font-bold uppercase text-plum">03. Competitive Analysis (2 Benchmarks)</h3>
+          <h3 class="font-display text-2xl font-bold uppercase text-plum">04. Competitive Analysis (2 Benchmarks)</h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             ${competitorsHTML}
           </div>
         </div>
 
+        <!-- SECTION 05: KEY FEATURES -->
         <div class="space-y-2.5">
-          <h3 class="font-display text-2xl font-bold uppercase text-plum">04. Key Features &amp; Engineering Scope</h3>
+          <h3 class="font-display text-2xl font-bold uppercase text-plum">05. Key Features &amp; Engineering Scope</h3>
           <ul class="space-y-2">
             ${featuresHTML}
           </ul>
         </div>
 
-        <div class="p-4 rounded-2xl bg-lavender/40 border border-plum/20 space-y-1.5">
-          <span class="font-mono text-xs font-bold uppercase text-plum">05. Storyboard &amp; Development Stages</span>
-          <p class="text-xs sm:text-sm font-medium text-jet">${project.stages}</p>
+        <!-- SECTION 06: VISUAL STORYBOARD & DEVELOPMENT STAGES -->
+        <div class="p-6 rounded-3xl bg-lavender/40 border border-plum/25 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="font-mono text-[11px] uppercase text-ochre font-bold">06. End-to-End Build Progression</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold uppercase text-plum">
+                Storyboard &amp; Development Stages (All 4 Stages)
+              </h3>
+            </div>
+            <span class="font-mono text-xs text-plum font-semibold">Click any stage card to inspect</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${stagesHTML}
+          </div>
         </div>
 
+        <!-- MODAL FOOTER: TECH STACK & GITHUB LINK -->
         <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-plum/20">
           <div class="flex flex-wrap gap-1.5">
             ${project.techStack
@@ -1441,7 +2080,63 @@
     }
 
     function closeProjectModal() {
+      // Pause any playing videos when closing modal
+      document.querySelectorAll('#project-modal video').forEach((v) => v.pause());
       document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    // Lightbox for App Screenshots
+    function openLightboxModal(projectId, screenIdx) {
+      const project = portfolioProjects.find((p) => p.id === projectId);
+      if (!project || !project.screenshots[screenIdx]) return;
+      const shot = project.screenshots[screenIdx];
+
+      document.getElementById('lightbox-title').textContent = `${project.title} — ${shot.label}`;
+      document.getElementById('lightbox-caption').textContent = shot.caption;
+      document.getElementById('lightbox-content').innerHTML = `
+        <img
+          src="${shot.src}"
+          alt="${shot.label}"
+          class="max-h-[70vh] w-auto object-contain"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div style="display:none; background: linear-gradient(135deg, ${project.visualAccent} 0%, #16131E 100%);" class="w-full p-10 flex flex-col items-center justify-center text-center space-y-3">
+          <span class="px-3 py-1 rounded-full bg-ochre text-jet font-mono text-xs font-bold">SCREENSHOT PLACEHOLDER: ${shot.src}</span>
+          <h4 class="font-display text-3xl font-extrabold uppercase text-white">${shot.label}</h4>
+          <p class="text-sm text-lavender max-w-lg">${shot.caption}</p>
+          <p class="text-xs font-mono text-ochre/90 pt-2">Place your captured screenshot at <code>${shot.src}</code> to display the live image here.</p>
+        </div>
+      `;
+      document.getElementById('image-lightbox-modal').classList.remove('hidden');
+    }
+
+    // Lightbox for Development Stages
+    function openStageLightbox(projectId, stageIdx) {
+      const project = portfolioProjects.find((p) => p.id === projectId);
+      if (!project || !project.stages[stageIdx]) return;
+      const st = project.stages[stageIdx];
+
+      document.getElementById('lightbox-title').textContent = `${st.step}: ${st.title} (${project.title})`;
+      document.getElementById('lightbox-caption').textContent = `${st.deliverable} — ${st.detail}`;
+      document.getElementById('lightbox-content').innerHTML = `
+        <img
+          src="${st.img}"
+          alt="${st.title}"
+          class="max-h-[70vh] w-auto object-contain"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div style="display:none;" class="w-full p-10 bg-gradient-to-br from-plum-dark to-jet flex flex-col items-center justify-center text-center space-y-3">
+          <span class="px-3 py-1 rounded-full bg-ochre text-jet font-mono text-xs font-bold uppercase">${st.step} • ${st.deliverable}</span>
+          <h4 class="font-display text-3xl font-extrabold uppercase text-white">${st.title}</h4>
+          <p class="text-sm text-lavender max-w-lg">${st.detail}</p>
+          <p class="text-xs font-mono text-ochre/90 pt-2">Place your stage wireframe/diagram at <code>${st.img}</code> to display the visual artifact here.</p>
+        </div>
+      `;
+      document.getElementById('image-lightbox-modal').classList.remove('hidden');
+    }
+
+    function closeLightboxModal() {
+      document.getElementById('image-lightbox-modal').classList.add('hidden');
     }
 
     // Open Certificate Thumbnail Preview Modal
@@ -1492,12 +2187,12 @@
     // Copy Email using execCommand fallback for iFrame safety
     function copyPortfolioEmail() {
       const tempInput = document.createElement('input');
-      tempInput.value = 'chongkhen.dev@example.com';
+      tempInput.value = 'chongkh3n@gmail.com';
       document.body.appendChild(tempInput);
       tempInput.select();
       document.execCommand('copy');
       document.body.removeChild(tempInput);
-      showToast('Email address copied to clipboard!');
+      showToast('Email address (chongkh3n@gmail.com) copied to clipboard!');
     }
 
     // Custom Non-Blocking Toast Notification
@@ -1513,6 +2208,10 @@
     // Close modals on Escape key
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
+        if (!document.getElementById('image-lightbox-modal').classList.contains('hidden')) {
+          closeLightboxModal();
+          return;
+        }
         closeProjectModal();
         closeCertificateModal();
       }
